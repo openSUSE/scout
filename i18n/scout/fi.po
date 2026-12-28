@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: scout.fi\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2018-10-05 12:05+0200\n"
-"PO-Revision-Date: 2026-12-24 16:14+0000\n"
+"PO-Revision-Date: 2026-12-28 20:57+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/scout/scout-"
 "master/fi/>\n"
@@ -140,7 +140,7 @@ msgstr "%s ei ole hakemisto"
 #: scout/__init__.py:462
 #, python-format
 msgid "Cannot not open database file '%s'"
-msgstr "Tietokannan '%s' avaaminen ei onnistu"
+msgstr "Tietokantatiedostoa \"%s\" ei voi avata"
 
 #: scout/__init__.py:785
 msgid "Available repositories:\n"
